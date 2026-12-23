@@ -14,3 +14,6 @@ Then to sync up:
 ```
 repo sync
 ```
+
+# DISCLAIMER
+I am not affiliated with Apple Corp./Xiaomi/BBK or LineageOS Team, this is a solo project designed to revive and bring fresh air to old devices.
