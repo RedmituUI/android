@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Redmitu UI device bring-up (WIP) -->
+  <!-- Uncomment when repos/branches are ready for sync -->
+
+  <!--
+  <project path="device/sony/dogo" name="RedmituUI/android_device_sony_dogo" revision="redmituui-5.1" />
+  <project path="device/sony/rhine-common" name="RedmituUI/android_device_sony_rhine-common" />
+  <project path="kernel/sony/msm8974" name="RedmituUI/android_kernel_sony_msm8974" />
+  <project path="vendor/sony" name="RedmituUI/proprietary_vendor_sony" />
+  -->
+</manifest>
